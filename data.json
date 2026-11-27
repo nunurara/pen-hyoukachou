@@ -1,0 +1,2359 @@
+{
+ "updated": "2026-10-20T09:33:04.481Z",
+ "pens": [
+  {
+   "id": "b-js-std",
+   "cat": "ball",
+   "name": "ジェットストリーム スタンダード",
+   "maker": "三菱鉛筆",
+   "model": "SXN-150",
+   "ink": "油性（低粘度）",
+   "sizes": "0.38 / 0.5 / 0.7 / 1.0",
+   "colorCount": 3,
+   "colorNote": "定番は黒・赤・青。別シリーズのカラーインク（SXN-150C）が8色",
+   "price": 165,
+   "features": "低粘度油性インクの先駆け（2006年発売）。速乾性があり、細字でもなめらかで濃く書ける。",
+   "barrel": "#2C3550",
+   "inkColor": "#1B1D2A",
+   "ratings": {
+    "cost": 5,
+    "flow": 2,
+    "dry": 4,
+    "bleed": 5,
+    "feel": 3,
+    "design": 2,
+    "knock": 2
+   },
+   "overall": 3,
+   "memo": "たまにインクがたまって汚くなる。基本的に字は上手にかけるけどあまりにひっかかりがなくて思った以上に文字が伸びちゃうことがある",
+   "verify": [
+    "sizes"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ライトブルー",
+     "hex": "#4FA8E0",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）。販売店では「入荷待ち」表示のものあり"
+    },
+    {
+     "n": "緑",
+     "hex": "#2E9A5A",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）"
+    },
+    {
+     "n": "ライムグリーン",
+     "hex": "#8CC63F",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）"
+    },
+    {
+     "n": "オレンジ",
+     "hex": "#F08A24",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）"
+    },
+    {
+     "n": "ベビーピンク",
+     "hex": "#F4A6C0",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）"
+    },
+    {
+     "n": "パープル",
+     "hex": "#7A4BC4",
+     "st": "不明",
+     "kind": "ink",
+     "note": "カラーインク（SXN-150C）"
+    },
+    {
+     "n": "ダークネイビー",
+     "hex": "#22304F",
+     "st": "定番",
+     "kind": "body",
+     "note": "2024年追加の定番軸色"
+    },
+    {
+     "n": "ライトグレー",
+     "hex": "#C9CDD4",
+     "st": "定番",
+     "kind": "body",
+     "note": "2024年追加の定番軸色"
+    },
+    {
+     "n": "ソフトグリーン",
+     "hex": "#A9CDB4",
+     "st": "定番",
+     "kind": "body",
+     "note": "2024年追加の定番軸色"
+    },
+    {
+     "n": "ソフトパープル",
+     "hex": "#BFB0D9",
+     "st": "定番",
+     "kind": "body",
+     "note": "2024年追加の定番軸色"
+    },
+    {
+     "n": "ソフトピンク",
+     "hex": "#EDBCC8",
+     "st": "定番",
+     "kind": "body",
+     "note": "2024年追加の定番軸色"
+    }
+   ]
+  },
+  {
+   "id": "b-js-lite",
+   "cat": "ball",
+   "name": "ジェットストリーム Lite touch ink シングル",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "油性（低粘度）",
+   "sizes": "0.38 / 0.5 / 0.7",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 220,
+   "features": "従来のジェットストリームより筆記抵抗を減らした軽い書き味の新インク。替芯は既存のジェットストリーム軸にも使える。",
+   "barrel": "#A9C7E8",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "手触りさらさら。",
+   "verify": [
+    "sizes",
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "b-one",
+   "cat": "ball",
+   "name": "ユニボール ワン",
+   "maker": "三菱鉛筆",
+   "model": "UMN-S",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.38 / 0.5",
+   "colorCount": null,
+   "colorNote": "定番20色（0.5mmは10色）＋フィーカ7色＋クリエイティブ3色、数量限定あり",
+   "price": 132,
+   "features": "速乾性インクなのに、色材を紙の表面に残すのでにじみ・裏抜けしにくい。黒が濃く、カラーは鮮やか。",
+   "barrel": "#E9E6E0",
+   "inkColor": "#111111",
+   "ratings": {
+    "flow": 4
+   },
+   "overall": 4,
+   "memo": "",
+   "verify": [
+    "sizes"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "イエロー",
+     "hex": "#F2C230",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "オレンジ",
+     "hex": "#F08A24",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "グリーン",
+     "hex": "#2E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ピンク",
+     "hex": "#E9579B",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "スカイブルー",
+     "hex": "#3FA9E0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ライトピンク",
+     "hex": "#F3A0BE",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルーブラック",
+     "hex": "#26314F",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ロイヤルブルー",
+     "hex": "#2747B8",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "ライトブルー",
+     "hex": "#6FC1EA",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "マンダリンオレンジ",
+     "hex": "#F4A23A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "ライムグリーン",
+     "hex": "#8CC63F",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "エメラルド",
+     "hex": "#1FA38A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "ベビーピンク",
+     "hex": "#F4B6C8",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "バイオレット",
+     "hex": "#7B4EC2",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "ブラウンブラック",
+     "hex": "#4A3428",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "ボルドーブラック",
+     "hex": "#5A2333",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "グリーンブラック",
+     "hex": "#24392F",
+     "st": "定番",
+     "kind": "ink",
+     "note": "0.38mmのみ"
+    },
+    {
+     "n": "カプチーノブラウン",
+     "hex": "#8C6A55",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー（2022年11月追加）。現在の販売状況は未確認"
+    },
+    {
+     "n": "マンゴーオレンジ",
+     "hex": "#E9A04A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー。赤シートで消える"
+    },
+    {
+     "n": "アボカドグリーン",
+     "hex": "#7E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー"
+    },
+    {
+     "n": "ネモフィラブルー",
+     "hex": "#7FA7D6",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー"
+    },
+    {
+     "n": "ポピーレッド",
+     "hex": "#D46A5E",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー"
+    },
+    {
+     "n": "プラムパープル",
+     "hex": "#8E6A9A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー"
+    },
+    {
+     "n": "セサミグレー",
+     "hex": "#8A8783",
+     "st": "定番",
+     "kind": "ink",
+     "note": "フィーカカラー"
+    },
+    {
+     "n": "白",
+     "hex": "#F7F7F4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "クリエイティブカラー"
+    },
+    {
+     "n": "金",
+     "hex": "#C9A44C",
+     "st": "定番",
+     "kind": "ink",
+     "note": "クリエイティブカラー"
+    },
+    {
+     "n": "銀",
+     "hex": "#B8BCC4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "クリエイティブカラー"
+    },
+    {
+     "n": "シマーソフトピンク",
+     "hex": "#F2C3CF",
+     "st": "限定",
+     "kind": "ink",
+     "note": "クリエイティブカラー（数量限定）"
+    },
+    {
+     "n": "シマーライトブルー",
+     "hex": "#BFDDF0",
+     "st": "限定",
+     "kind": "ink",
+     "note": "クリエイティブカラー（数量限定）"
+    },
+    {
+     "n": "シマーミントグリーン",
+     "hex": "#BFE5D3",
+     "st": "限定",
+     "kind": "ink",
+     "note": "クリエイティブカラー（数量限定）"
+    }
+   ]
+  },
+  {
+   "id": "b-one-f",
+   "cat": "ball",
+   "name": "ユニボール ワン F",
+   "maker": "三菱鉛筆",
+   "model": "UMN-SF",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.38 / 0.5",
+   "colorCount": 1,
+   "colorNote": "インクは黒。軸色が7色",
+   "price": 330,
+   "features": "ユニボール ワンのインク（黒）を載せた上位軸モデル。和の名前が付いたくすみ系の軸色。",
+   "barrel": "#5E6B7A",
+   "inkColor": "#111111",
+   "ratings": {
+    "flow": 3,
+    "dry": 5,
+    "bleed": 5,
+    "feel": 4,
+    "knock": 5,
+    "design": 5,
+    "cost": 3
+   },
+   "overall": 5,
+   "memo": "ノック感が重めでいい。軸色が和の色で統一されていてちょっと素敵。",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": "インクは黒のみ（2021年発売時）"
+    },
+    {
+     "n": "消炭（Fブラック）",
+     "hex": "#2E2E30",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.38mm・発売時の軸色"
+    },
+    {
+     "n": "無垢（Fグレー）",
+     "hex": "#B9B6B0",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.38mm"
+    },
+    {
+     "n": "花霞（Fピンク）",
+     "hex": "#E6C3C6",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.38mm"
+    },
+    {
+     "n": "日向夏（Fイエロー）",
+     "hex": "#EAD58A",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.38mm"
+    },
+    {
+     "n": "霜柱（Fブルー）",
+     "hex": "#A9C0D6",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    },
+    {
+     "n": "葉雫（Fグリーン）",
+     "hex": "#9DB89A",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    },
+    {
+     "n": "茜空（Fレッド）",
+     "hex": "#C9716A",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    }
+   ]
+  },
+  {
+   "id": "b-zento",
+   "cat": "ball",
+   "name": "ユニボール ゼント スタンダード",
+   "maker": "三菱鉛筆",
+   "model": "UBN-ZSC",
+   "ink": "水性",
+   "sizes": "0.38 / 0.5 / 0.7",
+   "colorCount": 3,
+   "colorNote": "シリーズで黒・赤・青",
+   "price": 275,
+   "features": "6年かけて開発した新しい水性インク（ZENTOインク）。軽くサラリとした書き心地。",
+   "barrel": "#3B4C78",
+   "inkColor": "#14161F",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "colorCount"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "b-powertank",
+   "cat": "ball",
+   "name": "パワータンク スタンダード",
+   "maker": "三菱鉛筆",
+   "model": "SN-200PT",
+   "ink": "油性（加圧）",
+   "sizes": "0.5 / 0.7 / 1.0",
+   "colorCount": null,
+   "colorNote": "",
+   "price": null,
+   "features": "インクを常に加圧しているので、上向き・濡れた紙・氷点下でも書ける。",
+   "barrel": "#C7CCD6",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model",
+    "sizes",
+    "colorCount",
+    "price"
+   ],
+   "colors": []
+  },
+  {
+   "id": "s-kurutoga",
+   "cat": "sharp",
+   "name": "クルトガ スタンダード",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "シャーペン",
+   "sizes": "0.3 / 0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": null,
+   "features": "書くたびに芯が少しずつ回る「クルトガエンジン」で、芯先がトガったまま細い字を書き続けられる。",
+   "barrel": "#E8EDF4",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "sizes",
+    "price",
+    "model"
+   ],
+   "colors": []
+  },
+  {
+   "id": "s-kurutoga-ks",
+   "cat": "sharp",
+   "name": "クルトガ KSモデル",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "シャーペン",
+   "sizes": "0.3 / 0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": null,
+   "features": "ペン先のブレを抑えたクルトガエンジンを搭載。書いているときに芯の動きを感じにくい。",
+   "barrel": "#D9C7E8",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "sizes",
+    "price",
+    "model"
+   ],
+   "colors": []
+  },
+  {
+   "id": "s-kurutoga-metal",
+   "cat": "sharp",
+   "name": "クルトガ メタル",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "シャーペン",
+   "sizes": "0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 2750,
+   "features": "ブラスト処理したアルミ軸で安定した筆記感。手になじむ「マイルドエッジグリップ」。",
+   "barrel": "#55627A",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": []
+  },
+  {
+   "id": "s-kurutoga-wood",
+   "cat": "sharp",
+   "name": "クルトガ ウッド",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "シャーペン",
+   "sizes": "0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 3850,
+   "features": "シリーズ初の天然木グリップを採用したモデル。",
+   "barrel": "#8A5A36",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "sizes",
+    "model"
+   ],
+   "colors": []
+  },
+  {
+   "id": "m-js-4and1",
+   "cat": "multi",
+   "name": "ジェットストリーム 多機能ペン 4&1",
+   "maker": "三菱鉛筆",
+   "model": "MSXE5-1000",
+   "ink": "油性（低粘度）",
+   "sizes": "0.38 / 0.5 / 0.7",
+   "colorCount": 4,
+   "colorNote": "黒・赤・青・緑＋シャープ（0.5mm）",
+   "price": 1100,
+   "features": "4色ボールペンとシャーペンの5機能。軸色のバリエーションが多い。",
+   "barrel": "#5B6B5A",
+   "inkColor": "#1B1D2A",
+   "ratings": {
+    "flow": 5,
+    "dry": 5,
+    "bleed": 5,
+    "switch": 3,
+    "knock": 4,
+    "grip": 3,
+    "design": 5,
+    "cost": 3
+   },
+   "overall": 4,
+   "memo": "ちょい太い。手ざわりがしっとりだけどべたつかなくてよい。持ちやすい。インクの出はめっちゃいい。ちょっと高い。",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "緑",
+     "hex": "#2E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "m-one3",
+   "cat": "multi",
+   "name": "ユニボール ワン 3",
+   "maker": "三菱鉛筆",
+   "model": "",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.38 / 0.5",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 1430,
+   "features": "ユニボール ワン初の3色ボールペン（2026年3月発売）。オープンワイヤークリップ付き。",
+   "barrel": "#D8CFC4",
+   "inkColor": "#111111",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "m-zento3",
+   "cat": "multi",
+   "name": "ユニボール ゼント スタンダードモデル 3色",
+   "maker": "三菱鉛筆",
+   "model": "UBE3-ZSC",
+   "ink": "水性",
+   "sizes": "0.38 / 0.5",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 825,
+   "features": "ZENTOインクの3色ボールペン。替芯はUBR-ZML。",
+   "barrel": "#B7A9D6",
+   "inkColor": "#14161F",
+   "ratings": {},
+   "memo": "",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "f-tradio",
+   "cat": "fp",
+   "name": "トラディオ・プラマン",
+   "maker": "ぺんてる",
+   "model": "TRJ50",
+   "ink": "水性",
+   "sizes": "0.4〜0.7",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青（カートリッジ交換式）",
+   "price": 605,
+   "features": "プラスチックのペン先で、万年筆のように筆圧で線の太さが変わる。替えカートリッジはMLJ20（¥242）。",
+   "barrel": "#1E1F24",
+   "inkColor": "#1B1D2A",
+   "ratings": {
+    "flow": 5,
+    "dry": 5,
+    "bleed": 2,
+    "line": 5,
+    "design": 5,
+    "cost": 3
+   },
+   "overall": 5,
+   "memo": "ちょっと高いけどめっちゃ書きやすい。回して持つことで好きな太さで書ける。",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黒",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": "国内モデルの軸色"
+    },
+    {
+     "n": "パステルイエロー",
+     "hex": "#F2E3A0",
+     "st": "限定",
+     "kind": "body",
+     "note": "ユーロ圏限定モデル。透明カートリッジ付き"
+    }
+   ]
+  },
+  {
+   "id": "pmve022fs",
+   "cat": "sign",
+   "name": "Pentel Sign Pen(ぺんてるサインペン)",
+   "maker": "ぺんてる",
+   "model": "S520",
+   "ink": "水性（染料）",
+   "sizes": "約2.0(中字)",
+   "colorCount": 8,
+   "colorNote": "",
+   "price": 110,
+   "features": "ぺんてるを代表する水性染料インクのサインペン。繊維芯のペン先でなめらかに書け、書類やメモ書きなど幅広い用途で使われる定番品。",
+   "barrel": "#1a1a1a",
+   "inkColor": "#111111",
+   "ratings": {
+    "flow": 5,
+    "dry": 4,
+    "bleed": 1,
+    "color": 4
+   },
+   "memo": "",
+   "verify": [
+    "model",
+    "sizes",
+    "price"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#d6232a",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#1f4fa3",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "緑",
+     "hex": "#2e8b57",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黒(軸)",
+     "hex": "#1a1a1a",
+     "st": "不明",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-acro150",
+   "cat": "ball",
+   "name": "アクロボール150",
+   "maker": "パイロット",
+   "model": "",
+   "ink": "油性（低粘度）",
+   "sizes": "0.3 / 0.5 / 0.7 / 1.0",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青（0.3mmで確認）",
+   "price": 165,
+   "features": "パイロット独自の低粘度油性「アクロインキ」。なめらかで、0.3mmは2021年に追加された。",
+   "barrel": "#3A4F7A",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model",
+    "price",
+    "colorCount"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-juiceup",
+   "cat": "ball",
+   "name": "ジュースアップ",
+   "maker": "パイロット",
+   "model": "",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.3 / 0.4 / 0.5",
+   "colorCount": 10,
+   "colorNote": "通常版10色。0.4mmはパステル・メタリック・クラシックグロッシー各6色を合わせて28色",
+   "price": 220,
+   "features": "超極細でも書きやすい顔料ゲルインキのノック式。シリーズの色展開が多い。",
+   "barrel": "#E9EDF2",
+   "inkColor": "#111111",
+   "ratings": {
+    "flow": 5,
+    "dry": 5,
+    "bleed": 5,
+    "feel": 5,
+    "knock": 5,
+    "design": 5,
+    "cost": 5
+   },
+   "overall": 5,
+   "memo": "まず軸が細くて良い。ちょっとゴムついてて滑らない。インクも出る。ペン先が丸くて紙をひっかけない。メタルカラー、パステルカラーなどカラバリも最高",
+   "verify": [
+    "model",
+    "price"
+   ],
+   "colors": [
+    {
+     "n": "ブラック",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルーブラック",
+     "hex": "#26314F",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブラウン",
+     "hex": "#6B4A35",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "グリーン",
+     "hex": "#2E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ライトブルー",
+     "hex": "#5FB4E6",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-juiceup3",
+   "cat": "multi",
+   "name": "ジュースアップ3",
+   "maker": "パイロット",
+   "model": "",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.4",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 550,
+   "features": "ジュースアップの3色ボールペン（2021年12月発売）。4色版のジュースアップ4（660円、緑入り）もある。",
+   "barrel": "#2C3A5A",
+   "inkColor": "#111111",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブラック",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ミッドナイト",
+     "hex": "#23304D",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "シルバー",
+     "hex": "#C4C8CF",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ホワイト",
+     "hex": "#F4F4F2",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "コーラル",
+     "hex": "#F08E7E",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ミント",
+     "hex": "#9ED9C6",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-drgrip41",
+   "cat": "multi",
+   "name": "ドクターグリップ4+1",
+   "maker": "パイロット",
+   "model": "",
+   "ink": "油性（低粘度）",
+   "sizes": "0.3 / 0.5 / 0.7",
+   "colorCount": 4,
+   "colorNote": "黒・赤・青・緑＋シャープ",
+   "price": 1100,
+   "features": "アクロインキの4色ボールペンとシャープペンの5機能。太めのグリップで疲れにくい。",
+   "barrel": "#3F5A7A",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model",
+    "sizes"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "緑",
+     "hex": "#2E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-thedrgrip",
+   "cat": "sharp",
+   "name": "ザ・ドクターグリップ",
+   "maker": "パイロット",
+   "model": "",
+   "ink": "",
+   "sizes": "0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 990,
+   "features": "グリップを回して振って芯を出す機能をオン・オフできる「フレフレロック」付き。ノック音を抑えた静音設計（2022年12月発売）。",
+   "barrel": "#2B3550",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "ネイビー",
+     "hex": "#26314F",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ダークグレー",
+     "hex": "#4A4E57",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "オリーブ",
+     "hex": "#6E7451",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ボルドー",
+     "hex": "#6A2433",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "シルバー",
+     "hex": "#BFC3CA",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pl-s20",
+   "cat": "sharp",
+   "name": "S20（エストゥエンティ）",
+   "maker": "パイロット",
+   "model": "HPS-2SK",
+   "ink": "",
+   "sizes": "0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 2530,
+   "features": "樹脂を含浸させたカバ材の木軸。低重心の細身で、使うほど手になじむ。",
+   "barrel": "#7A2E2E",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "sizes"
+   ],
+   "colors": [
+    {
+     "n": "ディープレッド",
+     "hex": "#7A2E2E",
+     "st": "定番",
+     "kind": "body",
+     "note": "ほかの軸色は未確認"
+    }
+   ]
+  },
+  {
+   "id": "zb-sarasaclip",
+   "cat": "ball",
+   "name": "サラサクリップ",
+   "maker": "ゼブラ",
+   "model": "JJ15",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.3 / 0.4 / 0.5 / 0.7 / 1.0",
+   "colorCount": 20,
+   "colorNote": "0.5mmは基本色に加えミルク・ビンテージ・デコシャインなどのシリーズあり",
+   "price": 132,
+   "features": "水性顔料のジェルインク。発色がよく、クリップで紙束を挟める。",
+   "barrel": "#2B2B2E",
+   "inkColor": "#111111",
+   "ratings": {
+    "flow": 4,
+    "dry": 2,
+    "bleed": 5,
+    "feel": 2,
+    "knock": 5,
+    "design": 2,
+    "cost": 4
+   },
+   "overall": 2,
+   "memo": "",
+   "verify": [
+    "sizes",
+    "colorCount"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルーブラック",
+     "hex": "#26314F",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "コバルトブルー",
+     "hex": "#1F4FB8",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ライトブルー",
+     "hex": "#5FB4E6",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "緑",
+     "hex": "#2E9A5A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ライトグリーン",
+     "hex": "#8CC63F",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黄",
+     "hex": "#F2C230",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "オレンジ",
+     "hex": "#F08A24",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ピンク",
+     "hex": "#E9579B",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ミルクグリーン",
+     "hex": "#BFE3C4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクブルーグリーン",
+     "hex": "#BFE3DD",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクブルー",
+     "hex": "#C3D8F0",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクパープル",
+     "hex": "#D8C8EA",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクレッド",
+     "hex": "#F2BFC0",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクピンク",
+     "hex": "#F6C9D9",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクオレンジ",
+     "hex": "#F6D2B4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "ミルクホワイト",
+     "hex": "#F5F3EC",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ミルクカラー"
+    },
+    {
+     "n": "シャイニーブルー",
+     "hex": "#5B8DD9",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーレッド",
+     "hex": "#D95B6A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーグリーン",
+     "hex": "#5BB07A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーピンク",
+     "hex": "#E88BB8",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーパープル",
+     "hex": "#9A7BCB",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーオレンジ",
+     "hex": "#EFA25A",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "シャイニーロイヤルブルー",
+     "hex": "#3E5FC4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "銅",
+     "hex": "#B87333",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "銀",
+     "hex": "#B8BCC4",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    },
+    {
+     "n": "金",
+     "hex": "#C9A44C",
+     "st": "定番",
+     "kind": "ink",
+     "note": "デコシャイン"
+    }
+   ]
+  },
+  {
+   "id": "zb-blen",
+   "cat": "ball",
+   "name": "ブレン",
+   "maker": "ゼブラ",
+   "model": "",
+   "ink": "油性",
+   "sizes": "0.5 / 0.7",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 165,
+   "features": "ペン先のブレ（振動）を抑える「ブレンシステム」を搭載。エマルジョンインク。nendoとの共同デザイン。",
+   "barrel": "#1E1F24",
+   "inkColor": "#1B1D2A",
+   "ratings": {
+    "flow": 2,
+    "dry": 4,
+    "bleed": 5,
+    "feel": 2,
+    "knock": 1,
+    "design": 4,
+    "cost": 3
+   },
+   "overall": 2,
+   "memo": "重量としては軽いのに全然するする書けない。書くの早い人は向いてないと思う。斜めにしたら出にくい。旧型持ってたけど全然好きじゃない。ノックもやわらかくて押した感がない",
+   "verify": [
+    "model",
+    "sizes",
+    "price"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黒",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "白",
+     "hex": "#F4F4F2",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "zb-blen3c",
+   "cat": "multi",
+   "name": "ブレン3C",
+   "maker": "ゼブラ",
+   "model": "B3AS88 / B3A88",
+   "ink": "油性",
+   "sizes": "0.5 / 0.7",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 440,
+   "features": "ブレンシステムの3色ボールペン。エマルジョンインク。替芯はSNC芯。",
+   "barrel": "#1E1F24",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黒",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "zb-sarasa3c",
+   "cat": "multi",
+   "name": "サラサクリップ3C",
+   "maker": "ゼブラ",
+   "model": "",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.4 / 0.5",
+   "colorCount": 3,
+   "colorNote": "黒・赤・青",
+   "price": 440,
+   "features": "サラサのジェルインク3色ボールペン。",
+   "barrel": "#26314F",
+   "inkColor": "#111111",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#111111",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "黒",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#B8333A",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.4mm"
+    },
+    {
+     "n": "モスグリーン",
+     "hex": "#6E7A55",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.4mm"
+    },
+    {
+     "n": "ミストブルー",
+     "hex": "#9FB6CC",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.4mm"
+    },
+    {
+     "n": "白",
+     "hex": "#F4F4F2",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    },
+    {
+     "n": "紺",
+     "hex": "#26314F",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    },
+    {
+     "n": "透明",
+     "hex": "#DDE3EA",
+     "st": "定番",
+     "kind": "body",
+     "note": "0.5mm"
+    }
+   ]
+  },
+  {
+   "id": "zb-delguard",
+   "cat": "sharp",
+   "name": "デルガード",
+   "maker": "ゼブラ",
+   "model": "P-MA85",
+   "ink": "",
+   "sizes": "0.3 / 0.5 / 0.7",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 495,
+   "features": "強い力をかけても芯が折れにくい内部機構を搭載。カラー芯や濃い芯では折れることがある。",
+   "barrel": "#3B5FA8",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [],
+   "colors": [
+    {
+     "n": "ブルー",
+     "hex": "#3B5FA8",
+     "st": "定番",
+     "kind": "body",
+     "note": "ほかの軸色は公式ページで色名未記載"
+    }
+   ]
+  },
+  {
+   "id": "tb-mglite",
+   "cat": "ball",
+   "name": "モノグラフライト",
+   "maker": "トンボ鉛筆",
+   "model": "BC-MGLU / BC-MGLE",
+   "ink": "油性",
+   "sizes": "0.38 / 0.5",
+   "colorCount": 3,
+   "colorNote": "黒・青・赤（青・赤はモノカラー軸のみ）",
+   "price": 220,
+   "features": "ペン先が細長く、書いている所が見やすい精密筆記向け。軽い書き味。",
+   "barrel": "#F2F2F2",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#2B5FD0",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "モノカラー",
+     "hex": "#2B4BD8",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "Smoky White",
+     "hex": "#E8E6E1",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "Smoky Blue",
+     "hex": "#9FB2C8",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "Smoky Brown",
+     "hex": "#A89282",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "Smoky Pink",
+     "hex": "#D9B5B8",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "Smoky Purple",
+     "hex": "#B3A7C4",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tb-airpress",
+   "cat": "ball",
+   "name": "エアプレス",
+   "maker": "トンボ鉛筆",
+   "model": "BC-AP",
+   "ink": "油性（加圧）",
+   "sizes": "0.7",
+   "colorCount": 1,
+   "colorNote": "黒",
+   "price": 770,
+   "features": "ノックのたびに空気でインクを加圧。上向き・湿った紙でも書ける。太軸で手袋をしたままでも握りやすい。",
+   "barrel": "#C9B79C",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "フルブラック",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "クリア",
+     "hex": "#DDE3EA",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "イエロー",
+     "hex": "#F2C230",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ベージュ",
+     "hex": "#C9B79C",
+     "st": "定番",
+     "kind": "body",
+     "note": "2026年5月追加（フィールドギアカラー）"
+    },
+    {
+     "n": "ブルーグレー",
+     "hex": "#7E8C9A",
+     "st": "定番",
+     "kind": "body",
+     "note": "2026年5月追加"
+    },
+    {
+     "n": "カーキ",
+     "hex": "#7A7451",
+     "st": "定番",
+     "kind": "body",
+     "note": "2026年5月追加"
+    }
+   ]
+  },
+  {
+   "id": "tb-mgmulti",
+   "cat": "multi",
+   "name": "モノグラフマルチ",
+   "maker": "トンボ鉛筆",
+   "model": "",
+   "ink": "油性（低粘度）",
+   "sizes": "0.5",
+   "colorCount": 2,
+   "colorNote": "黒・赤＋シャープ0.5mm＋消しゴム",
+   "price": 648,
+   "features": "ボールペン2色・シャープペン・くり出し式モノ消しゴムの多機能ペン（2018年発売）。現行品かどうかは確認できなかった。",
+   "barrel": "#2B4BD8",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "price",
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#1B1D2A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#D23A3A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "モノカラー",
+     "hex": "#2B4BD8",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ゴールド",
+     "hex": "#C9A44C",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ブラック",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ブルー",
+     "hex": "#3B5FA8",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ライム",
+     "hex": "#B5D34A",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ピンク",
+     "hex": "#F0A3BE",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tb-mg",
+   "cat": "sharp",
+   "name": "モノグラフ",
+   "maker": "トンボ鉛筆",
+   "model": "",
+   "ink": "",
+   "sizes": "0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 440,
+   "features": "振って芯を出す「フレノック」と、回してくり出すモノ消しゴムを搭載。",
+   "barrel": "#7E8187",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "sizes",
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "マットグレー",
+     "hex": "#7E8187",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "マットピンク",
+     "hex": "#D9AFB6",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "マットパープル",
+     "hex": "#9E8CB3",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "マットネイビー",
+     "hex": "#2F3A55",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "tb-mgfine",
+   "cat": "sharp",
+   "name": "モノグラフファイン",
+   "maker": "トンボ鉛筆",
+   "model": "",
+   "ink": "",
+   "sizes": "0.3 / 0.5",
+   "colorCount": null,
+   "colorNote": "",
+   "price": 1210,
+   "features": "メタル先軸で低重心、4段テーパーのペン先。消しゴムユニットにロック機構（2023年10月発売）。",
+   "barrel": "#BFC3CA",
+   "inkColor": "#4A4A4A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "シルバー",
+     "hex": "#BFC3CA",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    },
+    {
+     "n": "ブラック",
+     "hex": "#1E1F24",
+     "st": "定番",
+     "kind": "body",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "sk-bsid",
+   "cat": "ball",
+   "name": "ボールサインiDシングル",
+   "maker": "サクラクレパス",
+   "model": "",
+   "ink": "水性",
+   "sizes": "0.3 / 0.4 / 0.5",
+   "colorCount": 6,
+   "colorNote": "黒系6色から選べる",
+   "price": 440,
+   "features": "6種類の“黒”から好みを選べるボールペン（メーカー表記は水性）。0.5mmには数量限定の漆黒もある。",
+   "barrel": "#E6E2DA",
+   "inkColor": "#1B1D2A",
+   "ratings": {
+    "flow": 2,
+    "dry": 4,
+    "bleed": 5,
+    "feel": 3,
+    "knock": 4,
+    "design": 4,
+    "cost": 3
+   },
+   "overall": 1,
+   "memo": "太めの６角形で持ちやすくていい！と最初は思ったけど、結構ペン先近くで持つ人間としては、ペン先と軸の段差がとがっててめっちゃ気になる。軸がさらさら。\nなんか硬い。",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "ピュアブラック",
+     "hex": "#141414",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ナイトブラック",
+     "hex": "#1F2840",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ブルーブラック系"
+    },
+    {
+     "n": "フォレストブラック",
+     "hex": "#1F3328",
+     "st": "定番",
+     "kind": "ink",
+     "note": "グリーンブラック系"
+    },
+    {
+     "n": "モカブラック",
+     "hex": "#3B2A22",
+     "st": "定番",
+     "kind": "ink",
+     "note": "ブラウンブラック系"
+    },
+    {
+     "n": "ミステリアスブラック",
+     "hex": "#30223D",
+     "st": "定番",
+     "kind": "ink",
+     "note": "パープルブラック系"
+    },
+    {
+     "n": "ペンシルブラック",
+     "hex": "#3C3E42",
+     "st": "定番",
+     "kind": "ink",
+     "note": "グレーブラック系"
+    },
+    {
+     "n": "漆黒",
+     "hex": "#0A0A0A",
+     "st": "限定",
+     "kind": "ink",
+     "note": "0.5mm・数量限定"
+    }
+   ]
+  },
+  {
+   "id": "sk-bsid3c",
+   "cat": "multi",
+   "name": "ボールサインiD 3C",
+   "maker": "サクラクレパス",
+   "model": "GB3D854",
+   "ink": "水性",
+   "sizes": "0.4",
+   "colorCount": 3,
+   "colorNote": "“自分の黒”を含む3色",
+   "price": 935,
+   "features": "ボールサインiDの黒インクが入った3色ボールペン（メーカー表記は水性）。",
+   "barrel": "#1E1F24",
+   "inkColor": "#1B1D2A",
+   "ratings": {},
+   "memo": "",
+   "verify": [
+    "colorCount"
+   ],
+   "colors": []
+  },
+  {
+   "id": "pmvf7bp83",
+   "cat": "ball",
+   "name": "ユニボール シグノ",
+   "maker": "三菱鉛筆",
+   "model": "UM-151",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.28 / 0.38 / 0.5 / 0.7 / 1.0",
+   "colorCount": null,
+   "colorNote": "黒・赤・青を中心に多色展開(ピンク系・ブルー系などあり)",
+   "price": 110,
+   "features": "顔料ではなく染料系のゲルインクで、なめらかな書き味と発色の良さが特徴。ノック式ではなくキャップ式の標準モデルで、細字から太字まで線幅の選択肢が広い。",
+   "barrel": "#222222",
+   "inkColor": "#000000",
+   "ratings": {
+    "flow": 5,
+    "dry": 2,
+    "bleed": 4,
+    "feel": 4,
+    "knock": 1,
+    "design": 2,
+    "cost": 3
+   },
+   "overall": 3,
+   "memo": "0.28のインクの出がいいのでアナログイラストのペン入れにいい。ただしコピックで滲むことがあるし、書いてすぐはのびちゃう",
+   "verify": [
+    "model",
+    "sizes",
+    "colorCount",
+    "price"
+   ],
+   "colors": [
+    {
+     "n": "黒",
+     "hex": "#000000",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "赤",
+     "hex": "#d7141a",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青",
+     "hex": "#1f4fa3",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "青黒",
+     "hex": "#1b2a41",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "緑",
+     "hex": "#2e8b57",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ピンク",
+     "hex": "#f06292",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "オレンジ",
+     "hex": "#f28c28",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "紫",
+     "hex": "#7b3fa0",
+     "st": "不明",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pmvf82x5r",
+   "cat": "ball",
+   "name": "ジュース",
+   "maker": "パイロット",
+   "model": "LJU-10EF",
+   "ink": "ゲル（染料）",
+   "sizes": "0.38 / 0.5 / 0.7 /1.0",
+   "colorCount": 36,
+   "colorNote": "ブラック・ブルーブラックなど基本色に加え、多彩なカラーインク展開",
+   "price": 132,
+   "features": "パイロットのゲルインクボールペン。発色の良いカラーインクが豊富で、なめらかな書き味が特徴。",
+   "barrel": "#FFFFFF",
+   "inkColor": "#000000",
+   "ratings": {},
+   "overall": 3,
+   "memo": "インクが水っぽくなったサラサ。ほぼサラサ。色数が多くて柔らかい色まで網羅してるのが女性に刺さりそう",
+   "verify": [
+    "model"
+   ],
+   "colors": [
+    {
+     "n": "ブラック",
+     "hex": "#000000",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルーブラック",
+     "hex": "#1B2A4A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルー",
+     "hex": "#1E5BC6",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "レッド",
+     "hex": "#D6262B",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pmvf87vkr",
+   "cat": "ball",
+   "name": "ジュースプラス",
+   "maker": "パイロット",
+   "model": " LJL-14-B",
+   "ink": "ゲル（顔料）",
+   "sizes": "0.4",
+   "colorCount": 8,
+   "colorNote": "定番に加えてサクラ・ミント・ネモフィラ・ラベンダーがある",
+   "price": 165,
+   "features": "パイロットのゲルインキボールペン「ジュース」シリーズの上位・後継にあたるモデルで、ペン先が細く発色の良いカラーが特徴。なお「ジュース＋(ジュースプラス)」という名称の商品は私の知識では確認できず、近い商品として「ジュース アップ」で下書きしています。",
+   "barrel": "#FFFFFF",
+   "inkColor": "#000000",
+   "ratings": {
+    "knock": 5,
+    "dry": 4,
+    "flow": 4,
+    "bleed": 5,
+    "feel": 4,
+    "design": 3,
+    "cost": 5
+   },
+   "memo": "ノック感がいい。細くてかたい。",
+   "verify": [],
+   "colors": [
+    {
+     "n": "ブラック",
+     "hex": "#000000",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルーブラック",
+     "hex": "#1F2F4F",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "ブルー",
+     "hex": "#1E5BB8",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    },
+    {
+     "n": "レッド",
+     "hex": "#D6232A",
+     "st": "定番",
+     "kind": "ink",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
